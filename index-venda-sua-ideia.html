@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venda sua Ideia | Proposta para o Projeto Jovem Social</title>
+<meta name="description" content="Como se expressar, despertar seu potencial e criar suas próprias oportunidades, mesmo sendo tímido(a).">
+<meta property="og:title" content="Venda sua Ideia | Proposta para o Projeto Jovem Social">
+<meta property="og:description" content="Como se expressar, despertar seu potencial e criar suas próprias oportunidades, mesmo sendo tímido(a).">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --navy:#0F2238;
+  --navy-2:#1B3554;
+  --paper:#FFFFFF;
+  --soft:#EEF2F6;
+  --ink:#1D2733;
+  --muted:#5B6773;
+  --sun:#F4B73F;
+  --green:#1E9E4A;
+  --green-dark:#177A39;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.65;
+  font-size:18px;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto}
+.wide{max-width:960px;margin:0 auto}
+
+/* Topo */
+.hero{
+  background:var(--navy);
+  color:#fff;
+  padding:56px 20px 64px;
+  text-align:center;
+}
+.tag{
+  display:inline-block;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--navy);
+  background:var(--sun);
+  padding:6px 14px;
+  border-radius:999px;
+  margin-bottom:22px;
+}
+h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:700;
+  font-size:clamp(28px,5.4vw,46px);
+  line-height:1.16;
+  letter-spacing:-.01em;
+}
+h1 .hl{color:var(--sun)}
+.sub{
+  margin:20px auto 0;
+  max-width:620px;
+  color:#C9D4E0;
+  font-size:clamp(17px,2.8vw,20px);
+}
+.by{margin-top:22px;font-size:15px;color:#9FB0C3}
+
+/* Botão */
+.btn{
+  display:inline-block;
+  background:var(--green);
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  font-size:clamp(16px,3.2vw,20px);
+  line-height:1.3;
+  padding:20px 34px;
+  border-radius:10px;
+  box-shadow:0 6px 0 var(--green-dark);
+  transition:transform .1s,box-shadow .1s,background .15s;
+}
+.btn:hover{background:#22AD52}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--green-dark)}
+.hero .btn{margin-top:34px}
+
+/* Seções */
+section{padding:56px 20px}
+section.soft{background:var(--soft)}
+h2{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(25px,4.4vw,34px);
+  line-height:1.22;
+  color:var(--navy);
+  margin-bottom:22px;
+}
+p{margin-bottom:20px}
+strong{font-weight:700}
+.lead{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(20px,3.4vw,25px);
+  line-height:1.45;
+  color:var(--navy);
+}
+
+ul.check{list-style:none;margin:0 0 22px}
+ul.check li{position:relative;padding-left:30px;margin-bottom:12px}
+ul.check li::before{
+  content:"";position:absolute;left:4px;top:.62em;
+  width:10px;height:10px;background:var(--green);border-radius:50%;
+}
+
+.punch{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(20px,3.5vw,25px);
+  line-height:1.4;
+  color:var(--navy);
+  border-left:4px solid var(--sun);
+  padding:4px 0 4px 18px;
+  margin:28px 0 0;
+}
+
+/* Cartões */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:18px;
+  margin-top:8px;
+}
+.card{
+  background:var(--paper);
+  border:1px solid #D9E1E9;
+  border-top:4px solid var(--green);
+  border-radius:10px;
+  padding:22px 22px 8px;
+}
+.card h3{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:21px;
+  line-height:1.25;
+  color:var(--navy);
+  margin-bottom:12px;
+}
+.card ul{list-style:none;margin:0 0 14px}
+.card li{position:relative;padding-left:22px;margin-bottom:8px;font-size:16.5px;line-height:1.5}
+.card li::before{
+  content:"";position:absolute;left:2px;top:.55em;
+  width:8px;height:8px;background:var(--sun);border-radius:50%;
+}
+.mini{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:14px;
+  margin-top:8px;
+}
+.mini div{
+  background:var(--paper);
+  border-radius:10px;
+  padding:16px 18px;
+  font-weight:600;
+  color:var(--navy);
+  line-height:1.4;
+  border:1px solid #D9E1E9;
+}
+
+/* Apresentação */
+.intro{display:flex;align-items:center;gap:32px}
+.intro img{
+  width:190px;height:auto;flex:none;
+  border-radius:14px;
+  border:4px solid var(--sun);
+  box-shadow:0 12px 28px rgba(15,34,56,.25);
+}
+.intro p:last-child{margin-bottom:0}
+@media (max-width:620px){
+  .intro{flex-direction:column;text-align:center;gap:22px}
+  .intro img{width:170px}
+}
+
+/* Passo a passo */
+ol.steps{list-style:none;counter-reset:s;margin:0 0 8px}
+ol.steps li{
+  counter-increment:s;
+  position:relative;
+  padding:16px 18px 16px 70px;
+  margin-bottom:12px;
+  background:var(--soft);
+  border-radius:10px;
+  line-height:1.45;
+}
+ol.steps li::before{
+  content:counter(s);
+  position:absolute;left:16px;top:50%;transform:translateY(-50%);
+  width:40px;height:40px;border-radius:50%;
+  background:var(--green);color:#fff;
+  font-weight:700;font-size:19px;
+  display:flex;align-items:center;justify-content:center;
+}
+ol.steps li strong{display:block;color:var(--navy);font-size:19px}
+ol.steps li span{font-size:16.5px;color:var(--muted)}
+
+/* Final */
+.final{
+  background:var(--navy);
+  color:#fff;
+  text-align:center;
+  padding:64px 20px 68px;
+}
+.final h2{color:#fff}
+.final p{color:#C9D4E0;max-width:620px;margin:0 auto 26px}
+.final .big{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(21px,3.6vw,27px);
+  line-height:1.4;
+  color:#fff;
+  margin-bottom:30px;
+}
+footer{
+  text-align:center;
+  padding:22px 20px;
+  font-size:13px;
+  color:var(--muted);
+}
+@media (max-width:520px){
+  body{font-size:17px}
+  section{padding:44px 18px}
+  .hero{padding:40px 16px 48px}
+  .btn{display:block;padding:18px 20px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Proposta para o Projeto Jovem Social</span>
+    <h1>VENDA SUA <span class="hl">IDEIA, JOVEM!</span></h1>
+    <p class="sub">Como se expressar, despertar seu potencial e criar suas próprias oportunidades, mesmo sendo tímido(a)</p>
+    <a class="btn" href="#contato">QUERO CONVERSAR SOBRE ESSA PROPOSTA »</a>
+    <p class="by">Proposta apresentada à Diretora Michele, por Marco Niz</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap intro">
+    <img src="data:image/jpeg;base64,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" width="166" height="236" alt="Marco Niz">
+    <div>
+      <p class="lead">Olá, diretoria do Projeto Jovem Social.</p>
+      <p>Meu nome é <strong>Marco Niz</strong>. Sou um profissional do mercado musical e de comunicação.</p>
+      <p>Preparei esta proposta para ajudar os jovens do projeto a se expressar, acreditar em si e criar as próprias oportunidades. E ela nasceu de algo muito pessoal para mim.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Por que essa proposta é pessoal</h2>
+    <p class="lead">Eu fui um jovem como os que o Projeto Jovem Social atende.</p>
+    <p>Sou do litoral norte de São Paulo, da cidade de <strong>Ubatuba</strong>. Filho de mãe solteira e analfabeta, cresci numa comunidade e em situação de vulnerabilidade. Estatisticamente, eu tinha tudo para seguir um caminho difícil.</p>
+    <p>Mas projetos como a <strong>Creche Francisquinho</strong> me deram referência, apoio e a chance de enxergar outro caminho. Por isso, meu interesse em fazer parte do projeto não é só profissional. É pessoal.</p>
+    <p>Eu sei, na prática, o quanto um projeto como esse pode mudar a vida de um jovem. Agora quero retribuir, compartilhando o que aprendi.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que é o “Venda sua Ideia”?</h2>
+    <p>É uma capacitação para ensinar uma das habilidades mais importantes da vida: <strong>se expressar, se conectar com as pessoas e transformar talentos em oportunidades.</strong></p>
+    <p>Aqui, vender não é empurrar produto nem convencer alguém a qualquer custo. Vender é:</p>
+    <ul class="check">
+      <li>Saber se apresentar e mostrar o que sabe fazer.</li>
+      <li>Entender o que o outro precisa e oferecer uma solução.</li>
+      <li>Pedir uma oportunidade.</li>
+      <li>Lidar com o “não” sem desistir.</li>
+      <li>Criar conexões e abrir caminhos.</li>
+    </ul>
+    <p class="punch">Vender é se expressar sem medo da rejeição. É se abrir para o mundo.</p>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>O problema que ela resolve</h2>
+    <p>Muitos jovens têm talento e vontade, mas travam na hora de se colocar no mundo. Eles não sabem:</p>
+    <ul class="check">
+      <li>Como falar sobre si mesmos e fazer uma entrevista de emprego.</li>
+      <li>Como apresentar uma ideia ou divulgar um serviço no WhatsApp.</li>
+      <li>Como pedir uma chance e reagir a um “não”.</li>
+      <li>Como confiar no próprio potencial.</li>
+    </ul>
+    <p>O “Venda sua Ideia” desenvolve <strong>confiança, comunicação, autoconhecimento e coragem para agir.</strong> Não é uma palestra sobre empreendedorismo: é uma experiência em que o jovem aprende fazendo.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wide">
+    <div class="wrap">
+      <h2>Aprenda a vender suas ideias em qualquer lugar</h2>
+      <p>Seja um serviço, um produto ou a sua própria história profissional, o jovem aprende a apresentar e vender sua ideia em 4 canais:</p>
+    </div>
+    <div class="mini">
+      <div>Presencialmente: conversa, olho no olho e linguagem corporal</div>
+      <div>Nas redes sociais: como se mostrar e atrair interesse</div>
+      <div>Por telefone: como ligar e conduzir a conversa</div>
+      <div>No WhatsApp: mensagens simples que geram resposta</div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Técnicas de vendas, passo a passo</h2>
+    <p>Nada de teoria complicada. O jovem aprende um caminho simples, que facilita a venda em qualquer situação:</p>
+    <ol class="steps">
+      <li><strong>Se apresentar</strong><span>Dizer quem é e o que sabe fazer em 30 ou 60 segundos.</span></li>
+      <li><strong>Ouvir e perguntar</strong><span>Fazer boas perguntas para entender o que o outro precisa.</span></li>
+      <li><strong>Oferecer uma solução</strong><span>Criar uma oferta clara, que mostra o valor do que está sendo oferecido.</span></li>
+      <li><strong>Pedir a oportunidade</strong><span>Ter coragem de fazer o convite ou o pedido, sem enrolar.</span></li>
+      <li><strong>Lidar com o “não”</strong><span>Entender a rejeição como parte do processo e continuar.</span></li>
+      <li><strong>Fazer follow-up</strong><span>Retomar a conversa sem insistir e transformar contato em oportunidade.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wide">
+    <div class="wrap"><h2>Como será realizado</h2>
+    <p>Em duas partes, sempre de forma acolhedora, sem pressão e sem obrigar ninguém a se expor antes de se sentir pronto.</p></div>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Na sala de aula</h3>
+        <ul>
+          <li>Dinâmicas de autoconhecimento: quem sou eu e o que sei fazer?</li>
+          <li>Conversas sobre medo, vergonha e rejeição.</li>
+          <li>Jogos de comunicação e de venda.</li>
+          <li>Apresentação pessoal em 30 ou 60 segundos.</li>
+          <li>Mensagens de WhatsApp que geram resposta.</li>
+          <li>Simulações de entrevista de emprego.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>2. Na prática, “na rua”</h3>
+        <ul>
+          <li>Conversar com pessoas e descobrir o que elas precisam.</li>
+          <li>Apresentar uma ideia para pessoas reais.</li>
+          <li>Divulgar um serviço ou produto.</li>
+          <li>Fazer uma abordagem respeitosa no comércio local.</li>
+          <li>Registrar aprendizados e resultados.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap"><p class="punch">Na rua, o jovem deixa de apenas “saber” e passa a fazer.</p></div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wide">
+    <div class="wrap"><h2>O que cada jovem leva</h2></div>
+    <div class="mini">
+      <div>Mais confiança para falar e se apresentar</div>
+      <div>Uma frase clara de apresentação pessoal</div>
+      <div>Uma mensagem pronta para o WhatsApp</div>
+      <div>Mais preparo para entrevistas e currículo</div>
+      <div>Técnicas de venda passo a passo para usar em qualquer canal</div>
+      <div>Menos medo do “não”</div>
+    </div>
+    <div class="wrap" style="margin-top:26px">
+      <p>A meta não é transformar todos em empreendedores de uma hora para outra. É que cada jovem entenda que <strong>já tem algo valioso a oferecer</strong> e aprenda a mostrar isso ao mundo.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Potencializa o que o projeto já faz</h2>
+    <p>O Projeto Jovem Social já qualifica jovens e os prepara para o mercado de trabalho. O “Venda sua Ideia” entra como complemento, para ajudar o jovem a transformar o que aprende em ação concreta.</p>
+    <p>Serve para quem faz cursos como barbearia, culinária, fotografia, manutenção de celular, trança, informática, marketing digital ou artesanato, e também para quem é tímido, inseguro ou quer entrar no mercado de trabalho.</p>
+    <ul class="check">
+      <li>Complementa os cursos já existentes.</li>
+      <li>Estimula autoestima, autonomia e protagonismo.</li>
+      <li>Prepara para entrevista, emprego e empreendedorismo.</li>
+      <li>Cria uma ponte entre formação, comunicação e geração de renda.</li>
+    </ul>
+    <p class="punch">A proposta não substitui o trabalho do projeto. Ela potencializa.</p>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Quem sou eu</h2>
+    <p>Meu nome é <strong>Marco Niz</strong>. Trabalho com vendas, comunicação e produção cultural desde <strong>1998</strong>, quando comecei vendendo shows de bandas na minha cidade, Ubatuba.</p>
+    <ul class="check">
+      <li>Autor de 5 livros no mercado musical.</li>
+      <li>Produtor cultural, com projetos aprovados pelo Ministério da Cultura/Funarte entre milhares de propostas de todo o Brasil.</li>
+      <li>Desde 2015, infoprodutor na Hotmart, com mais de 50 produtos criados e clientes no Brasil, Colômbia, Paraguai, Portugal e Moçambique.</li>
+      <li>Ajudo artistas a venderem seus shows no Brasil e no exterior, incluindo apresentações no Montreux Jazz Festival, na Suíça.</li>
+      <li>Palestras, oficinas e capacitações em centros culturais e feiras de música, no Brasil, no Chile e na Argentina.</li>
+      <li>Jornalista com registro (DRT), com três anos de experiência em jornal.</li>
+    </ul>
+    <p>Minha experiência me ensinou que vender não é só técnica. É uma habilidade humana, criativa e transformadora, e é isso que quero compartilhar com os jovens do projeto.</p>
+  </div>
+</section>
+
+<section class="final" id="contato">
+  <div class="wrap">
+    <h2>Podemos definir os próximos passos juntos?</h2>
+    <p class="big">Vamos dar aos jovens do Projeto Jovem Social a oportunidade de aprender a se expressar, acreditar em si mesmos e criar as próprias oportunidades.</p>
+    <p>Se essa proposta fizer sentido para você e para a equipe, vamos conversar sobre a melhor forma de integrar o “Venda sua Ideia” à rotina do projeto, respeitando o formato, o público e os objetivos já existentes.</p>
+    <a class="btn" href="https://wa.me/5571982396150?text=Ol%C3%A1%20Marco%2C%20vi%20a%20proposta%20%22Venda%20sua%20Ideia%22%20e%20quero%20conversar.">QUERO CONVERSAR COM O MARCO »</a>
+  </div>
+</section>
+
+<footer>Proposta “Venda sua Ideia” · Marco Niz</footer>
+
+</body>
+</html>
